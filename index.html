@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Change the Narrative with Praise Outreach Proposal</title>
+  <meta name="description" content="A foundation with the goal of feeding the hungry and offering hope. Join our outreach: donate or volunteer." />
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://CNWP-proposal.vercel.app/" />
+    <meta property="og:title" content="Change the Narrative with Praise Outreach Proposal" />
+    <meta
+      property="og:description"
+      content="A foundation with the goal of feeding the hungry and offering hope. Join our outreach: donate or volunteer."
+    />
+    <meta
+      property="og:image"
+      content="https://CNWP-proposal.vercel.app/praise.png"
+    />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://CNWP-proposal.vercel.app/" />
+    <meta property="twitter:title" content="Change the Narrative with Praise Outreach Proposal" />
+    <meta
+      property="twitter:description"
+      content="A foundation with the goal of feeding the hungry and offering hope. Join our outreach: donate or volunteer."
+    />
+    <meta
+      property="twitter:image"
+      content="https://CNWP-proposal.vercel.app/praise.png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#0b7a66;
+      --accent-2:#0f9f8a;
+      --muted:#6b7280;
+      --bg:#f8fafb;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.7);
+      --max-width:1100px;
+      color-scheme: light;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg, #f3faf6 0%, #f8fafb 50%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:40px 20px;
+      display:flex;
+      justify-content:center;
+    }
+    .site{
+      width:100%;
+      max-width:var(--max-width);
+      background:transparent;
+      margin:0 auto;
+    }
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:20px;margin-bottom:28px
+    }
+    .brand{
+      display:flex;gap:14px;align-items:center;
+      text-decoration:none;color:inherit
+    }
+    .logo{
+      width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;box-shadow:0 6px 18px rgba(11,122,102,0.18)
+    }
+    .brand h1{font-size:18px;margin:0}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+    nav{display:flex;gap:14px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:600;cursor:pointer;text-decoration:none}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,122,102,0.12)}
+
+    /* HERO */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;margin-bottom:32px
+    }
+    .hero-card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.82));
+      padding:28px;border-radius:18px;box-shadow:0 8px 30px rgba(12,40,30,0.06)
+    }
+    .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(11,122,102,0.08);color:var(--accent-2);font-weight:700;font-size:12px}
+    h2{font-size:28px;margin:14px 0 8px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .stats{display:flex;gap:12px;margin:14px 0}
+    .stat{background:linear-gradient(180deg, #fff, #fbfffd);padding:12px;border-radius:12px;flex:1;text-align:center}
+    .stat h3{margin:0;font-size:18px;color:var(--accent)}
+    .stat p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .cta-row{display:flex;gap:10px;margin-top:12px}
+    .secondary{background:transparent;border:1px solid rgba(15,159,138,0.12);color:var(--accent);padding:10px 12px;border-radius:10px}
+
+    /* RIGHT PANEL — Outreach summary */
+    .panel{padding:18px;border-radius:14px;background:linear-gradient(180deg,#ffffff, #fbfffd);box-shadow:0 6px 18px rgba(11,122,102,0.04)}
+    .panel h4{margin:0 0 8px}
+    .progress{height:12px;background:#eef6f4;border-radius:999px;overflow:hidden}
+    .progress > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-2));width:0%;transition:width 1s ease}
+    .plan{display:flex;align-items:center;gap:10px;margin:12px 0}
+    .plan .icon{width:46px;height:46px;border-radius:10px;background:rgba(11,122,102,0.06);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* DETAILS */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(12,40,30,0.03)}
+    .card h5{margin:0 0 6px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Volunteer & Donate form */
+    .forms{display:flex;gap:18px;margin-top:22px}
+    form{background:linear-gradient(180deg,#fff,#fbfffd);padding:16px;border-radius:12px;flex:1}
+    .field{display:flex;flex-direction:column;margin-bottom:10px}
+    label{font-size:13px;margin-bottom:6px;color:#102022}
+    input[type=text],input[type=email],input[type=number],textarea,select{padding:10px;border-radius:10px;border:1px solid #e6eef0;background:transparent}
+    textarea{min-height:86px;resize:vertical}
+    .small{font-size:13px;color:var(--muted);margin-top:6px}
+
+    /* testimonials */
+    .testimonials{display:flex;gap:12px;overflow:auto;padding-bottom:6px}
+    .quote{min-width:250px}
+
+    /* FAQ & Footer */
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+    .faq-item{padding:12px}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:repeat(2,1fr)}
+      .forms{flex-direction:column}
+    }
+    @media (max-width:560px){
+      .grid-3{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+      .brand h1{font-size:16px}
+
+      .faq {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    /* small interactions */
+    .fade-in{opacity:0;transform:translateY(8px);animation:enter .7s forwards}
+    @keyframes enter{to{opacity:1;transform:none}}
+
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(15,159,138,0.09);color:var(--accent-2);font-weight:700}
+
+    .modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.5);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+    .modal .inner{background:white;padding:20px;border-radius:12px;max-width:520px;width:92%;text-align:center}
+    .modal.show{visibility:visible;opacity:1}
+
+    /* accessible focus */
+    a:focus,button:focus,input:focus,textarea:focus{outline:3px solid rgba(11,122,102,0.16);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="site" role="main">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden>CT</div>
+        <div>
+          <h1>Change the Narrative<br><small style="font-weight:500;color:var(--muted);font-size:13px">with Praise</small></h1>
+          <p style="margin-top:6px;color:var(--muted);font-size:12px">Humanitarian outreach. Feeding hope, restoring dignity</p>
+        </div>
+      </a>
+      <nav aria-label="Primary navigation">
+       <a class="btn" href="https://wa.me/2348052630970?text=Hello%2C%20I%20will%20like%20to%20donate%20to%20support%20your%20outreach.">Donate</a>
+        <a class="btn ghost" href="https://wa.me/2348052630970?text=Hello%2C%20I%20will%20like%20to%20volunteer%20to%20support%20your%20outreach.">Volunteer</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card fade-in" style="animation-delay:.05s">
+        <span class="kicker">Outreach Proposal • 2025</span>
+        <h2>Let’s feed the hungry and change lives together.</h2>
+        <p class="lead">We are organizing a community outreach to distribute warm meals and short-term support. This proposal explains the plan, volunteer needs and how your support will create measurable impact.</p>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem">
+            <h3 id="meals-count">500+</h3>
+            <p>Amount to be served</p>
+          </div>
+          <div class="stat" role="listitem">
+            <h3>500+</h3>
+            <p>People to be reached</p>
+          </div>
+          <div class="stat" role="listitem">
+            <h3>25</h3>
+            <p>Active volunteers</p>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn" href="https://wa.me/2348052630970?text=Hello%2C%20I%20will%20like%20to%20donate%20to%20support%20your%20outreach.">Donate now</a>
+          <a class="secondary" href="https://wa.me/2348052630970?text=Hello%2C%20I%20want%20to%20make%20an%20enquiry%20about%20the%20upcoming%20outreach">Make Enquiry</a>
+        </div>
+
+        <!-- <div class="forms" style="margin-top:18px">
+          <form id="volunteer" aria-labelledby="volTitle">
+            <h4 id="volTitle">Join as a Volunteer</h4>
+            <div class="field">
+              <label for="vname">Full name</label>
+              <input id="vname" type="text" placeholder="Jane Doe" required>
+            </div>
+            <div class="field">
+              <label for="vemail">Email</label>
+              <input id="vemail" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="vrole">How would you like to help?</label>
+              <select id="vrole">
+                <option>Food distribution</option>
+                <option>Logistics & transport</option>
+                <option>Medical support</option>
+                <option>Photography & storytelling</option>
+                <option>Fundraising</option>
+              </select>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="button" class="btn" onclick="submitVolunteer()">Sign up</button>
+              <small class="small">We'll follow up by email with next steps.</small>
+            </div>
+          </form>
+
+          <form id="donation" aria-labelledby="donTitle">
+            <h4 id="donTitle">Support financially</h4>
+            <div class="field">
+              <label for="dname">Full name</label>
+              <input id="dname" type="text" placeholder="John Smith">
+            </div>
+            <div class="field">
+              <label for="demail">Email</label>
+              <input id="demail" type="email" placeholder="you@example.com">
+            </div>
+            <div class="field">
+              <label for="amount">Donation amount (NGN / USD)</label>
+              <input id="amount" type="number" placeholder="5000" min="1">
+              <div class="small">Your donation pays for meals, kits and logistics. Example: NGN 2,000 feeds one person.</div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="button" class="btn" onclick="submitDonation()">Donate</button>
+              <button type="button" class="btn ghost" onclick="fillExample()">Give NGN 2,000</button>
+            </div>
+          </form>
+        </div> -->
+
+      </div>
+
+      <aside class="panel fade-in" style="animation-delay:.12s">
+        <h4>Current outreach plan</h4>
+        <p class="small">Goal: Reach 500+ people with a hot meal and short-term referrals. Date: <strong>coming soon</strong>. Location: To be coordinated with local partners.</p>
+
+        <div style="margin-top:12px">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><strong>Fundraising progress</strong><span id="prog-label">0%</span></div>
+          <div class="progress" aria-hidden><i id="prog"></i></div>
+        </div>
+
+        <div style="margin-top:12px">
+          <h5>Why support us?</h5>
+          <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted)">
+            <li>Local leadership with a clear distribution plan.</li>
+            <li>Transparent accounting and post-outreach report.</li>
+            <li>Focus on dignity warm food, safe packaging, hygiene.</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:14px">
+          <h5>Volunteer roles</h5>
+          <div class="plan">
+            <div class="icon">FD</div>
+            <div>
+              <strong>Food distribution</strong>
+              <p class="small">Serve meals and help with queues.</p>
+            </div>
+          </div>
+          <div class="plan">
+            <div class="icon">LG</div>
+            <div>
+              <strong>Logistics</strong>
+              <p class="small">Transport, setup and safety.</p>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </section>
+
+    <section id="proposal" class="fade-in" style="animation-delay:.18s">
+      <div class="grid-3">
+        <div class="card">
+          <h5>Mission & Vision</h5>
+          <p>We act immediately to feed people while always seeking long-term partnerships to reduce recurring need. Every outreach is an opportunity to restore dignity and share hope.</p>
+        </div>
+        <div class="card">
+          <h5>Target & Metrics</h5>
+          <p>Target: 500+ meals • Metrics tracked: meals served, people registered, volunteer hours and funds spent. We will publish a full report within 7 days after the outreach.</p>
+        </div>
+        <div class="card">
+          <h5>Budget (high-level)</h5>
+          <p>Meals & ingredients: 60% • Hygiene kits: 15% • Transport & logistics: 15% • Misc (permits, comms): 10% • All funds will be recorded and receipted.</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px;align-items:flex-start;margin-top:12px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h4>Detailed timeline</h4>
+          <ol style="color:var(--muted)">
+            <li>2 weeks: Confirm venue, partners & volunteers.</li>
+            <li>1 week: Purchase supplies.</li>
+            <li>Day before: Prepare meals & load transport.</li>
+            <li>Outreach day: Serve, register beneficiaries, provide referrals.</li>
+            <li>Within 7 days: Publish report, receipts and photos.</li>
+          </ol>
+        </div>
+        <div style="flex:1;min-width:260px">
+          <h4>Accountability</h4>
+          <p class="small">We keep digital records of purchases and distribution lists (with consent). Donors will receive a summary email with photos. If you require formal receipts for accounting, we will provide them.</p>
+        </div>
+      </div>
+
+      <h4 style="margin-top:18px">Testimonials</h4>
+      <div class="testimonials" aria-live="polite">
+        <div class="card quote">
+          <strong>Joyce A.</strong>
+          <p class="small" style="margin-top:8px">"I never expected a hot meal and a kind word that day. Your outreach gave me hope and reminded me I’m not alone."</p>
+        </div>
+        <div class="card quote">
+          <strong>Samuel K.</strong>
+          <p class="small" style="margin-top:8px">"Transparent and caring. I volunteered last time and saw how organized everything was."</p>
+        </div>
+        <div class="card quote">
+          <strong>Community Partner</strong>
+          <p class="small" style="margin-top:8px">"This outreach connected us to people we couldn't reach before. The level of planning made a real difference."</p>
+        </div>
+      </div>
+
+      <div class="faq" aria-label="Frequently asked questions">
+        <div class="card faq-item">
+          <h5>How will the outreach be organized on the day?</h5>
+          <p class="small">Volunteers will arrive early to set up, prepare meals, and organize distribution points. Meals will be distributed in an orderly, respectful manner.</p>
+        </div>
+        <div class="card faq-item">
+          <h5>What happens if it rains or there are unexpected challenges?</h5>
+          <p class="small">We have contingency plans, including covered areas and flexible logistics. Our team will adapt as needed to ensure everyone is served safely and efficiently, regardless of weather or other challenges.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <div style="display:flex;gap:12px;align-items:center;margin-top:22px;flex-wrap:wrap;justify-content:space-between">
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="pill">Trusted Local Team</div>
+        <div class="pill">Transparent Reporting</div>
+      </div>
+
+      <div>
+        <a class="btn" href="https://wa.me/2348052630970?text=Hello%2C%20I%20will%20like%20to%20donate%20to%20support%20your%20outreach.">Donate</a>
+        <a class="btn ghost" href="https://wa.me/2348052630970?text=Hello%2C%20I%20will%20like%20to%20volunteer%20to%20support%20your%20outreach.">Volunteer</a>
+      </div>
+    </div>
+
+    <footer>
+      <p style="margin-top:18px">© <strong>Change the Narrative with Praise</strong> • Registered volunteers and partners. For questions: <a style="color: red;" href="https://wa.me/2348052630970?text=hello%2C%20I%20want%20to%20make%20an%20enquiry%20about%20the%20outreach%20program" rel="noopener" target="_blank">click here</a></p>
+    </footer>
+
+  </div>
+
+  <!-- Modal -->
+  <!-- <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="inner">
+      <h3 id="modalTitle">Thank you</h3>
+      <p id="modalMsg">We appreciate your support — a confirmation email will arrive shortly.</p>
+      <div style="margin-top:12px"><button class="btn" onclick="closeModal()">Close</button></div>
+    </div>
+  </div> -->
+
+  <script>
+    // Simulate small local state — no server required for prototype
+    const prog = document.getElementById('prog');
+    const progLabel = document.getElementById('prog-label');
+
+    // Mock fundraising progress in percentage — you can set this dynamically
+    let currentProgress = 24; // percent — replace when real data is connected
+    function updateProgress(){
+      prog.style.width = currentProgress + '%';
+      progLabel.textContent = currentProgress + '%';
+    }
+    updateProgress();
+
+    function submitVolunteer(){
+      const name = document.getElementById('vname').value.trim();
+      const email = document.getElementById('vemail').value.trim();
+      if(!name || !email){
+        alert('Please enter name and email to sign up as a volunteer.');
+        return;
+      }
+      // In real site, here you'd POST to your server or use a 3rd-party service
+      showModal('Volunteer registration received', `Thanks ${name}. We will email ${email} with next steps.`);
+      // Clear form
+      document.getElementById('vname').value='';document.getElementById('vemail').value='';
+    }
+
+    function submitDonation(){
+      const name = document.getElementById('dname').value.trim();
+      const email = document.getElementById('demail').value.trim();
+      const amount = Number(document.getElementById('amount').value);
+      if(!amount || amount <= 0){
+        alert('Please enter a valid donation amount.');
+        return;
+      }
+      // pretend to process donation
+      showModal('Donation received', `Thank you ${name || 'supporter'}. We received your pledge of ${amount}. A receipt will be sent to ${email || 'your email'}.`);
+
+      // update mock progress visually
+      currentProgress = Math.min(100, currentProgress + Math.round(amount/2000));
+      updateProgress();
+
+      // clear form
+      document.getElementById('dname').value='';document.getElementById('demail').value='';document.getElementById('amount').value='';
+    }
+
+    function fillExample(){
+      document.getElementById('amount').value = 2000;
+    }
+
+    function showModal(title, msg){
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalMsg').textContent = msg;
+      document.getElementById('modal').classList.add('show');
+    }
+    function closeModal(){
+      document.getElementById('modal').classList.remove('show');
+    }
+
+    // Small accessibility nicety: close modal on Escape
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape') closeModal();
+    });
+
+    // Decorative animation: reveal counts (digit by digit)
+    (function animateCounts(){
+      const el = document.getElementById('meals-count');
+      const target = 500;
+      let current = 0;
+      const step = Math.ceil(target/40);
+      const t = setInterval(()=>{
+        current = Math.min(target, current + step);
+        el.textContent = current.toLocaleString() + '+';
+        if(current >= target) clearInterval(t);
+      },30);
+    })();
+
+  </script>
+</body>
+</html>
